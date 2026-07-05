@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp">
+
+    <View
+        android:id="@+id/filterCircle"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/filter_circle"/>
+
+    <TextView
+        android:id="@+id/filterName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filter"
+        android:textSize="12sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>
